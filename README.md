@@ -1,6 +1,8 @@
-# Customer Churn Prediction using Machine Learning
+# Telecom customer churn prediction
 
 [![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/drive/1-TPzLjqoYMORqik0BgdspOs6pdnygeHZ?usp=sharing)
+
+**Coursework notebook:** [Open the checked-in notebook](Customer_Churn_Prediction.ipynb). Use the [checked-in CSV](Telco-Customer-Churn.csv) if you run it locally; update the dataset path for your environment. Treat the model scores below as results from the notebook's split, not production performance.
 
 This project predicts telecom customer churn using machine learning techniques.  
 Customer churn refers to customers leaving a service provider. Predicting churn helps companies take proactive actions to retain customers and reduce revenue loss.
@@ -119,7 +121,7 @@ customer-churn-prediction-ml
 ├── Customer_Churn_Prediction.ipynb
 ├── Telco-Customer-Churn.csv
 ├── Customer_Churn_Prediction_Report.pdf
-├── ROC.png
+├── roc_curve.png
 ├── CONFUSION_MATRIX.png
 └── README.md
 ```
